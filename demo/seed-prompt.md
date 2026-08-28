@@ -1,0 +1,1 @@
+$fix-everywhere Use the approved change and target URLs in `demo/input/rename-sweep.md`. Inspect only those URLs and write the live result to `demo/output/live-change-sweep.md`. Print the output path and summary counts.

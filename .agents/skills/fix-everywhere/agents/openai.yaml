@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fix Everywhere"
+  short_description: "Audit website copy after approved GTM changes"
+  default_prompt: "Use $fix-everywhere to audit the supplied website pages against an approved GTM change and write a sourced change sweep."
