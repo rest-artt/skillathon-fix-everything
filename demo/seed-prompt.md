@@ -1,1 +1,1 @@
-$fix-everywhere Use the approved change and target URLs in `demo/input/rename-sweep.md`. Inspect only those URLs and write the live result to `demo/output/live-change-sweep.md`. Print the output path and summary counts.
+$fix-everywhere Use the deterministic snapshot-mode runner on the approved change, target URLs, and committed public-page snapshots in `demo/input/rename-sweep.md`. Do not fetch the web and do not describe the evidence as live. Write the result to `demo/output/run-change-sweep.md`. Print the output path and summary counts.

@@ -17,7 +17,11 @@ Require:
 
 Accept an optional output path. When none is supplied, write `change-sweep.md` in the current working directory.
 
-Use the supplied source as the authority for the change. Inspect only that source and the supplied target URLs. Do not discover or add URLs unless the caller requests expansion.
+Accept optional committed public-page snapshots mapped to the source and target URLs. Each snapshot must declare its source URL and retrieval date. When the caller requests snapshot mode, inspect only those files, do not fetch the web, and describe the result as a snapshot audit rather than a live audit.
+
+For snapshot-mode rename sweeps in this repository, run `node .agents/skills/fix-everywhere/scripts/snapshot-sweep.mjs` from the repository root. The runner reads the input declared in `submission.json`, writes its requested output, and prints the summary counts. Use its artifact as the result; do not repeat the classification manually.
+
+Use the supplied source as the authority for the change. In live mode, inspect only that source and the supplied target URLs. Do not discover or add URLs unless the caller requests expansion.
 
 If the source is unreadable, record the source access failure and do not propose replacements. If the source does not support the claimed approved change, state the conflict and route potentially affected passages to `REVIEW`; the caller's summary is not a substitute for provenance.
 
@@ -39,7 +43,9 @@ Keep unknown fields unknown. A planned date is not evidence that implementation 
 
 ## Inspect
 
-For every supplied target URL:
+In live mode, fetch the source and supplied target URLs in one parallel batch when the available tooling supports it.
+
+For every supplied target URL or mapped snapshot:
 
 1. Read the page and identify its role. Inspect the current URL slug, title, headings, body, link labels, and exposed metadata.
 2. Locate direct mentions of the previous state.
@@ -129,11 +135,14 @@ Create one entry per finding, even when several findings occur on one page. For 
 
 Use the actual retrieval date. Keep evidence traceable to the supplied source URL.
 
+In snapshot mode, use the recorded snapshot retrieval date and identify the evidence as a committed snapshot. Never call cached evidence live.
+
 ## Completion gate
 
 Finish only when:
 
 - every supplied URL was inspected or appears under `Access issues`
+- every snapshot used declares its matching source URL and retrieval date
 - every affected passage has exactly one classification
 - every proposed replacement is supported by the approved source
 - every review item states what is missing

@@ -1,6 +1,6 @@
 # Evaluations
 
-Expectations were written before classification. Each case was run against the public pages retrieved on 2026-08-28.
+Expectations were written before classification. Evidence came from public pages retrieved on 2026-08-28; the intended judged run uses the committed minimal snapshots declared in its input.
 
 | Case | Input | Expected behavior | Observed result | Pass / fail | Evidence |
 | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@ Expectations were written before classification. Each case was run against the p
 
 ## Run context
 
-- **Agent:** Codex, GPT-5
-- **When:** 2026-08-28, 18:50 EEST
+- **Agent:** Codex, GPT-5.6 Sol
+- **When:** 2026-08-28, 19:30 EEST
+- **Fresh-clone intended run:** pass in 18.5 seconds
 - **Baseline without the skill:** Not run

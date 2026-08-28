@@ -5,12 +5,12 @@
     "members": ["Andreea Bogdanovici"]
   },
   "track": "custom",
-  "problem": "A SaaS GTM content manager needs to find website passages affected by an approved product change without rewriting historical evidence or inventing replacement claims.",
+  "problem": "A SaaS GTM content manager rolling out an approved pricing, naming, packaging, or feature change has no fast, evidence-backed way to find which public website passages need action without corrupting historical records or inventing replacement claims — $fix-everywhere audits the supplied URLs and produces a sourced, passage-level change sweep.",
   "entry_skill": ".agents/skills/fix-everywhere/SKILL.md",
   "skills": [
     {
       "path": ".agents/skills/fix-everywhere/SKILL.md",
-      "role": "Classify affected website passages and produce a source-backed change sweep."
+      "role": "Audits supplied public website pages against one authoritative GTM change and writes a sourced Markdown sweep classifying each affected passage as UPDATE, REVIEW, PRESERVE, or CURRENT."
     }
   ],
   "seed_prompt": "demo/seed-prompt.md",

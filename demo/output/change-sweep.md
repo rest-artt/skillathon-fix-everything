@@ -1,12 +1,14 @@
 # Change Sweep
 
+Snapshot audit based only on the committed public-page snapshots listed in `demo/input/rename-sweep.md`. No live web retrieval was performed.
+
 ## Approved change
 
 Previous: ChatGPT Team
 Current: ChatGPT Business
 Effective date: August 29, 2025
 Source: https://help.openai.com/en/articles/12111915-chatgpt-business-rename-faq
-Retrieved: 2026-08-28
+Retrieved: 2026-08-28 (committed snapshot)
 
 ## Summary
 
@@ -20,24 +22,24 @@ Access issues: 0
 
 ## Update
 
-No supported updates found.
+None.
 
 ## Review
 
 ### https://help.openai.com/en/articles/11489188-sso-for-chatgpt-team-faq
 
-Current passage: The current article title and body use `ChatGPT Business`, but the live URL slug contains `chatgpt-team`.
-Reason: The source supports the plan rename but does not authorize a URL migration or define redirect and SEO behavior.
-Needs confirmation: Confirm whether URL slugs are in scope and approve the destination slug and permanent redirect behavior.
-Evidence: https://help.openai.com/en/articles/12111915-chatgpt-business-rename-faq
-Retrieved: 2026-08-28
+Current passage: URL slug `11489188-sso-for-chatgpt-team-faq` retains the previous plan name.
+Reason: The page title and inspected guidance use ChatGPT Business, but the approved source does not authorize URL migration or establish redirect behavior.
+Needs confirmation: An SEO and publishing decision authorizing the new URL and required redirect behavior.
+Evidence: demo/input/snapshots/sso-business.md and https://help.openai.com/en/articles/12111915-chatgpt-business-rename-faq
+Retrieved: 2026-08-28 (committed snapshot)
 
 ## Preserve
 
-### https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes
+### https://help.openai.com/en/articles/12111915-chatgpt-business-rename-faq
 
-Current passage: Dated entries before August 29, 2025 use Team and ChatGPT Team as the plan was named when those releases occurred.
-Reason: Rewriting contemporaneous release notes would alter the historical record.
+Current passage: As of August 29th, 2025, the ChatGPT Team plan has been renamed to ChatGPT Business.
+Reason: This dated statement records the rename from ChatGPT Team to ChatGPT Business. Replacing the previous name would corrupt the historical account.
 
 ## Current
 

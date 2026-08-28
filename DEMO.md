@@ -16,16 +16,16 @@
 
 1. Open Codex at the repository root.
 2. Paste [`demo/seed-prompt.md`](demo/seed-prompt.md).
-3. Watch for `demo/output/live-change-sweep.md` and summary counts covering all three target URLs.
+3. Watch for `demo/output/run-change-sweep.md` and summary counts covering all three sourced snapshots.
 4. If nothing is visible after 60 seconds, open [`demo/output/change-sweep.md`](demo/output/change-sweep.md).
 
 ## Show this — 25 seconds
 
-**Result:** The fallback classifies the current SSO URL slug as `REVIEW`, dated release-note terminology as `PRESERVE`, and the models page as `CURRENT`. It proposes no unsupported replacement.
+**Result:** The fallback classifies the current SSO URL slug as `REVIEW`, explanatory rename history as `PRESERVE`, and the models page as `CURRENT`. It proposes no unsupported replacement.
 
-**Evidence:** Every actionable result includes the authoritative URL and retrieval date; the output explains the missing SEO decision.
+**Evidence:** Every committed snapshot declares its public source URL and retrieval date; the output explains the missing SEO decision without calling cached evidence live.
 
-**Fallback output was produced:** 2026-08-28 at 18:50 EEST by Codex using `$fix-everywhere` against the three public URLs in `demo/input/rename-sweep.md`.
+**Fallback output was produced:** 2026-08-28 at 19:30 EEST by Codex 5.6 Sol using `$fix-everywhere` and the deterministic snapshot runner. The fresh-clone run completed in 18.5 seconds.
 
 ## Evals — 10 seconds
 

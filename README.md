@@ -54,14 +54,18 @@ The generated change sweep contains:
 
 See [`DEMO.md`](DEMO.md) for the two-minute run sheet, [`demo/output/change-sweep.md`](demo/output/change-sweep.md) for the fallback output, and [`demo/evals.md`](demo/evals.md) for the three observed evaluation cases.
 
+An additional observed temporal-language case is documented in [`demo/examples/o3-retirement.md`](demo/examples/o3-retirement.md): a dated OpenAI o3 retirement announcement whose deadline had passed, but whose completion still required current confirmation.
+
 ## Structure
 
 ```text
 .agents/skills/fix-everywhere/
 ├── SKILL.md
-└── references/
-    ├── change-types.md
-    └── classification-policy.md
+├── references/
+│   ├── change-types.md
+│   └── classification-policy.md
+└── scripts/
+    └── snapshot-sweep.mjs
 
 demo/
 ├── seed-prompt.md
@@ -70,7 +74,9 @@ demo/
 └── evals.md
 ```
 
-The skill has no runtime dependencies and no custom scripts.
+The skill has no external runtime dependencies. Its deterministic snapshot runner uses Node.js from the organizer environment; live mode remains agent-driven.
+
+The judged run uses committed minimal snapshots with public source URLs and retrieval dates so it is deterministic on the organizer laptop. The reusable skill also supports direct live URL inspection when snapshot mode is not requested.
 
 ## Validation
 
